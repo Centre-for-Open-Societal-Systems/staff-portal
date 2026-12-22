@@ -1,4 +1,5 @@
 "use client";
+import { brand } from '@/shared/config/brand';
 import Image from "next/image";
 import { useLocale, useTranslations } from 'next-intl';
 import Link from 'next/link';
@@ -13,8 +14,8 @@ export default function Header() {
         <header className="w-full bg-white flex items-center justify-between p-3 fixed top-0 left-0 right-0 z-20 h-17.5">
             <Link href={`/${locale}`} className="flex items-center gap-2">
                 <Image
-                    src={"/openg2p_logo.png"}
-                    alt="Registry Logo"
+                    src={brand.logo}
+                    alt={brand.name}
                     width={40}
                     height={40}
                     className="w-10 h-10 object-contain"

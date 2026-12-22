@@ -5,6 +5,7 @@ import { getMessages, getTranslations } from 'next-intl/server';
 import { Header } from "@/components";
 import { Roboto, Roboto_Slab } from 'next/font/google'
 import { AuthProvider } from "@/context/Authcontext";
+import { brand } from "@/shared/config/brand";
 
 const roboto = Roboto({
     weight: ['300', '400', '500', '700'],
@@ -31,10 +32,10 @@ export async function generateMetadata({
     const t = await getTranslations({ locale });
 
     return {
-        title: "Openg2p",
+        title: `${brand.name} Staff Portal`,
         description: "",
         icons: {
-            icon: "/openg2p_logo_white.svg",
+            icon: brand.favicon,
         },
     };
 }

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useTranslations } from 'next-intl';
 import { IconDisplay } from '@/components';
+import { brand } from '@/shared/config/brand';
 
 interface AppCard {
     id: number;
@@ -27,11 +28,11 @@ export default function Home() {
         <div className="w-full min-h-[calc(100vh-52px)] flex flex-col">
             <div className="w-full h-31.5 bg-[#E9BC19] flex flex-col items-center justify-center text-center">
                 <h1 className="font-roboto-slab font-semibold text-[28px] leading-[100%]">
-                    {t('welcomeTitle')}
+                    {t('welcomeTitle', { brand: brand.name })}
                 </h1>
 
                 <p className="mt-2 font-normal font-roboto text-[16px] text-black/70">
-                    {t('welcomeDescription')}
+                    {t('welcomeDescription', { brand: brand.name })}
                 </p>
             </div>
 
@@ -66,19 +67,19 @@ export default function Home() {
             <div className="w-full bg-[#191919]">
                 <div className="px-30 py-6 flex items-center justify-between text-white text-[14px] font-normal font-roboto">
                     <div>
-                        {t('footerCopyright')}
+                        {t('footerCopyright', { brand: brand.name, year: new Date().getFullYear() })}
                     </div>
                     <div className="flex items-center gap-8">
                         <span
                             className="cursor-pointer hover:text-[#E9BC19]"
-                            onClick={() => window.open("https://www.openg2p.org/privacy-policy", "_blank")}
+                            onClick={() => window.open(brand.privacyPolicyUrl, "_blank")}
                         >
                             {t('privacyPolicy')}
                         </span>
                         <div className="w-px h-4 bg-white opacity-70" />
                         <span
                             className="cursor-pointer hover:text-[#E9BC19]"
-                            onClick={() => window.open("https://www.openg2p.org", "_blank")}
+                            onClick={() => window.open(brand.websiteUrl, "_blank")}
                         >
                             {t('contactUs')}
                         </span>
