@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { useTranslations } from 'next-intl';
 import { IconDisplay } from '@/components';
-import { brand } from '@/shared/config/brand';
+import { useBrand } from '@/context/BrandContext';
 
 interface AppCard {
     id: number;
@@ -24,6 +24,7 @@ export default function Home() {
     }, []);
 
     const t = useTranslations();
+    const brand = useBrand();
     return (
         <div className="w-full min-h-[calc(100vh-52px)] flex flex-col">
             <div className="w-full h-31.5 bg-[#E9BC19] flex flex-col items-center justify-center text-center">

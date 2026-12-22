@@ -1,5 +1,5 @@
 "use client";
-import { brand } from '@/shared/config/brand';
+import { useBrand } from '@/context/BrandContext';
 import Image from "next/image";
 import { useLocale, useTranslations } from 'next-intl';
 import Link from 'next/link';
@@ -8,6 +8,7 @@ import { ProfileDropdown } from '@/components';
 
 export default function Header() {
     const t = useTranslations();
+    const brand = useBrand();
     const locale = useLocale();
 
     return (
