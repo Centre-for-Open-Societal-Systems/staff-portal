@@ -17,9 +17,9 @@
   "stepReissueToken": "Token nach Anpassung der Rollen neu ausstellen",
   "accessDenied": "Zugriff verweigert",
   "noPermission": "Sie haben keine Berechtigung, diese Anwendung anzuzeigen.",
-  "welcomeTitle": "Willkommen im OpenG2P Mitarbeiterportal",
-  "welcomeDescription": "OpenG2P bietet sichere, quelloffene und interoperable Lösungen, die Regierungen und humanitären Organisationen helfen, Sozialleistungen effizient bereitzustellen.",
-  "footerCopyright": "© 2026 OpenG2P.org. Alle Rechte vorbehalten.",
+  "welcomeTitle": "Willkommen im {brand} Mitarbeiterportal",
+  "welcomeDescription": "{brand} bietet sichere, quelloffene und interoperable Lösungen, die Regierungen und humanitären Organisationen helfen, Sozialleistungen effizient bereitzustellen.",
+  "footerCopyright": "© {year} {brand}. Alle Rechte vorbehalten.",
   "privacyPolicy": "Datenschutzrichtlinie",
   "contactUs": "Kontaktieren Sie uns"
 }

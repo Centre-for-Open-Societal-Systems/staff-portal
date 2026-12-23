@@ -17,9 +17,9 @@
   "stepReissueToken": "Reissue the token after role adjustment",
   "accessDenied": "Access Denied",
   "noPermission": "You don't have permission to view this application.",
-  "welcomeTitle": "Welcome to OpenG2P Staff Portal",
-  "welcomeDescription": "OpenG2P offers secure, open-source, and interoperable solutions to help governments and humanitarian organisations deliver social benefits efficiently.",
-  "footerCopyright": "© 2026 OpenG2P.org. All Rights Reserved.",
+  "welcomeTitle": "Welcome to {brand} Staff Portal",
+  "welcomeDescription": "{brand} offers secure, open-source, and interoperable solutions to help governments and humanitarian organisations deliver social benefits efficiently.",
+  "footerCopyright": "© {year} {brand}. All Rights Reserved.",
   "privacyPolicy": "Privacy Policy",
   "contactUs": "Contact Us"
 }

@@ -107,7 +107,7 @@ export default function MyProfile() {
                     </div> */}
                     {/* <div className="mt-auto pt-10 px-12.5 py-4 text-start">
                         <p className="text-[14px] text-black/50">Powered by</p>
-                        <p className="text-[18px] text-black/50">OpenG2P Registry</p>
+                        <p className="text-[18px] text-black/50">OpenAgriNet Registry</p>
                     </div> */}
                 </div>
             </div>

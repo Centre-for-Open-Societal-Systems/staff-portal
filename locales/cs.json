@@ -17,9 +17,9 @@
   "stepReissueToken": "Znovu vystavte token po úpravě rolí",
   "accessDenied": "Přístup odepřen",
   "noPermission": "Nemáte oprávnění k zobrazení této aplikace.",
-  "welcomeTitle": "Vítejte v portálu zaměstnanců OpenG2P",
-  "welcomeDescription": "OpenG2P nabízí bezpečná, open-source a interoperabilní řešení, která pomáhají vládám a humanitárním organizacím efektivně poskytovat sociální dávky.",
-  "footerCopyright": "© 2026 OpenG2P.org. Všechna práva vyhrazena.",
+  "welcomeTitle": "Vítejte v portálu zaměstnanců {brand}",
+  "welcomeDescription": "{brand} nabízí bezpečná, open-source a interoperabilní řešení, která pomáhají vládám a humanitárním organizacím efektivně poskytovat sociální dávky.",
+  "footerCopyright": "© {year} {brand}. Všechna práva vyhrazena.",
   "privacyPolicy": "Zásady ochrany osobních údajů",
   "contactUs": "Kontaktujte nás"
 }

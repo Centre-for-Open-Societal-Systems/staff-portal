@@ -82,6 +82,13 @@ staffPortalUi:
     IAM_URL: '{{ tpl .Values.global.iamUrl $ }}'
     LOGIN_PROVIDER_ID: '1'
     COOKIE_DOMAIN: '.{{ .Release.Namespace }}.{{ tpl .Values.global.domain $ }}'
+    # Branding: change these to rebrand the portal without a rebuild. The logo and
+    # favicon are paths under public/ or full URLs.
+    BRAND_NAME: OpenAgriNet
+    BRAND_LOGO_URL: /oan_logo.png
+    BRAND_FAVICON_URL: /oan_favicon.png
+    BRAND_PRIVACY_POLICY_URL: https://www.openg2p.org/privacy-policy
+    BRAND_WEBSITE_URL: https://www.openg2p.org
   envVarsFrom: {}
 
   startupProbe:
