@@ -68,22 +68,26 @@ export default function Home() {
             <div className="w-full bg-[#191919]">
                 <div className="px-30 py-6 flex items-center justify-between text-white text-[14px] font-normal font-roboto">
                     <div>
-                        {t('footerCopyright', { brand: brand.name, year: new Date().getFullYear() })}
+                        {t('footerCopyright', { brand: brand.name, year: brand.year })}
                     </div>
                     <div className="flex items-center gap-8">
-                        <span
+                        <a
+                            href={brand.privacyPolicyUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
                             className="cursor-pointer hover:text-[#E9BC19]"
-                            onClick={() => window.open(brand.privacyPolicyUrl, "_blank")}
                         >
                             {t('privacyPolicy')}
-                        </span>
+                        </a>
                         <div className="w-px h-4 bg-white opacity-70" />
-                        <span
+                        <a
+                            href={brand.websiteUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
                             className="cursor-pointer hover:text-[#E9BC19]"
-                            onClick={() => window.open(brand.websiteUrl, "_blank")}
                         >
                             {t('contactUs')}
-                        </span>
+                        </a>
                     </div>
                 </div>
             </div>
