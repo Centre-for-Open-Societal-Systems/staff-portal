@@ -17,9 +17,9 @@ export default function Header() {
                 <Image
                     src={brand.logo}
                     alt={brand.name}
-                    width={40}
+                    width={187}
                     height={40}
-                    className="w-10 h-10 object-contain"
+                    className="h-10 w-auto max-w-50 object-contain"
                     unoptimized
                 />
                 <div className="flex items-center gap-3">
